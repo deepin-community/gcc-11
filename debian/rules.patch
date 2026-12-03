@@ -371,3 +371,6 @@ update-patches: $(series_stamp)
 
 patch: $(patch_stamp)
 .PHONY: patch series quilt autotools
+
+# Security fixes.
+debian_patches += CVE-2023-4039
