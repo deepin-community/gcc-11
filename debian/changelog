@@ -1,3 +1,11 @@
+gcc-11 (11.4.0-3deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2023-4039 (medium) - aarch64: Make stack smash canary
+    protect saved registers   Upstream: https://github.com/gcc-
+    mirror/gcc/commit/bea0985749c12fcc264710586addb7838cc61e6d.patch
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 04 Dec 2026 02:09:30 +0800
+
 gcc-11 (11.4.0-3) unstable; urgency=medium
 
   * Add pie support on Deepin and Uos.
